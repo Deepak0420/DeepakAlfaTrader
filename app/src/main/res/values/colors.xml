@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_bg">#07111F</color>
+    <color name="navy_panel">#0F1E30</color>
+    <color name="navy_card_border">#1D3552</color>
+    <color name="cyan_accent">#00D9C5</color>
+    <color name="buy_green">#16C784</color>
+    <color name="sell_red">#EA3943</color>
+    <color name="warn_amber">#F5B700</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9FB3C8</color>
+</resources>
